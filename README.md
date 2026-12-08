@@ -37,16 +37,6 @@
 
 ---
 
-## 🛠️ Repository Files
-
-- `index.html` — Complete self-contained single-file web application (HTML, CSS, JS, Service Worker offline cache).
-- `test_quiz_responses.csv` & `test_multiclass_roster.csv` — Sample test files covering all 11 grading modes, spoof detection, and multi-period ID matching.
-- `TESTING_CHECKLIST.md` — Step-by-step verification guide.
-- `.github/ISSUE_TEMPLATE/` — Structured bug report (with PII-free `.pwrkey` diagnostics) and feature request templates.
-
----
-
 ## 📄 License
 
-Powered by **PowerKey** ([https://github.com/airpioa/PowerKey/](https://github.com/airpioa/PowerKey/))  
 Licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** — free to use and modify in any personal or educational project, non-commercial use only, with attribution linking back to this repository.
