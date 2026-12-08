@@ -2,6 +2,8 @@
 
 **Automated quiz grader, flashcard short-answer reviewer, and multi-class Student ID matcher built specifically for PowerSchool (PowerTeacher Pro) — 100% browser-based with zero server uploads.**
 
+> 📋 **Quick Docs:** [Contributing Guide](CONTRIBUTING.md) • [Testing Checklist](/tests/TESTING_CHECKLIST.md) • [FAQ](FAQ.md)
+
 🔗 **Repository:** [https://github.com/airpioa/PowerKey/](https://github.com/airpioa/PowerKey/)  
 📝 **PowerSchool-Ready Google Forms Template:** [PowerKey Form Template (`Last, First` & `Period`)](https://docs.google.com/forms/d/1BeYfDml1y_ktH1d9IDcJJ2mR89DE_KEYqdzI03FY4rk/template/preview)
 
