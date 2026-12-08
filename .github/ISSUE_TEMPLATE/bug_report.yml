@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report a bug or issue with PowerKey (paste your anonymized diagnostic report)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use **Export Issue Ticket Info** inside PowerKey (Settings → Export Issue Ticket Info) to paste your anonymized diagnostic report below. **Do not include student names or IDs.**
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Upload quiz responses...
+        2. Click Grade Responses...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: PowerKey Diagnostic Report (Anonymized / No Student PII)
+      description: Paste the Markdown/JSON block from PowerKey's "Export Issue Ticket Info" button.
+      render: markdown
+    validations:
+      required: true
