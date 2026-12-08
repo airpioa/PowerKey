@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: PowerKey Repository & Documentation
+    url: https://github.com/airpioa/PowerKey/
+    about: View setup instructions and documentation before opening a ticket.
