@@ -4,7 +4,7 @@
 
 If you discover a security vulnerability, data-leak risk, or flaw in **PowerKey** (<https://github.com/airpioa/PowerKey/>), please report it responsibly so it can be resolved before public exploitation:
 
-1. **GitHub Security Advisories (Preferred):** Private Vulnerability Reporting is enabled on <https://github.com/airpioa/PowerKey/>, submit a draft advisory through the **Security** tab.
+1. **GitHub Security Advisories (Preferred):** Private Vulnerability Reporting is enabled go to <https://github.com/airpioa/PowerKey/security/advisories/new>, to submit a draft advisory
 2. **GitHub Issues (Non-Sensitive / General Bugs):** For non-exploitable bugs or general issues, open an issue via <https://github.com/airpioa/PowerKey/issues/new/choose> and attach your PII-free `.pwrkey` diagnostic file. Please avoid posting exploit payloads or sensitive school/district details publicly.
 
 When reporting a vulnerability, please include:
